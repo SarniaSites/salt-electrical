@@ -42,8 +42,8 @@ The hero is a plain headline next to a photo cut to the logo's slanted panel sha
 - **Colours / fonts:** `tailwind.config.js`, then `npm install && npm run build`.
 - **Services explorer:** each service has a branch in the circuit SVG (`<g class="branch" data-tab="…">` in the services section) and a matching panel (`<div data-svc="…">`). To add one, copy a branch (move its `y` values down 100 and grow the SVG `viewBox` height) and copy a panel with the same key. Add the service to the form's `<select>` too.
 - **Placeholder photos (swap before going live):** the pack had no job photos, so `images/work/` holds stock placeholders:
-  - `electrician-meter`, `commercial`: Unsplash (photos by ThisisEngineering), Unsplash licence
-  - `consumer-unit`: Unsplash, Unsplash licence
+  - `electrician-meter`, `commercial`: Unsplash (photo-1621905251189 and photo-1621905252507), Unsplash licence
+  - `consumer-unit`: Unsplash (photo-1544724569), Unsplash licence
   - `new-lights`: Wikimedia Commons, "Shane Henning, electrician, installing new LED bulbs" (NPS / Jacob W. Frank), public domain
   - `sockets`: Wikimedia Commons, "Electrician installing socket 20160817" by Santeri Viinamäki, CC BY-SA 4.0 (needs a credit if it stays; better replaced)
   Replace each with the client's own photo at the same file names (1600px `name.webp` + 800px `name-sm.webp`).
