@@ -1,34 +1,30 @@
-/** SALT Electrical: Tailwind config
- *  Every colour below is sampled from the business's own logo and banner
- *  (_fb-pack/images/profile.jpg and cover.jpg), then given a role.
- */
+/** @type {import('tailwindcss').Config} */
+// SALT Electrical — every colour below was sampled from the client's own logo and Facebook banner.
 module.exports = {
-  content: ['./index.html', './thanks.html', './404.html', './assets/js/**/*.js'],
+  content: ['./*.html', './assets/js/**/*.js'],
   theme: {
     extend: {
       colors: {
-        // ink: the black slanted panel behind "SALT" in the logo (#151515)
-        ink: { DEFAULT: '#151515', soft: '#3b3936', mute: '#5f5b55' },
-        // cream: the ground of the logo and banner (#fef5ec)
-        cream: { DEFAULT: '#fef5ec', deep: '#f5e7d6', paper: '#fffaf4' },
-        // action: the orange "ELECTRICAL" bar (#fc9606). The ONLY click-me colour.
-        action: { DEFAULT: '#fc9606', dark: '#e48500', tint: '#ffe2b8' },
-        // steel: the grey fuse caps in the logo (#949492); line-art and rules
-        steel: { DEFAULT: '#949492', light: '#d9d6d0' },
-        // lamp: a lit-bulb tint derived from the logo orange; illustrations only
-        lamp: { DEFAULT: '#ffd27d', soft: '#fff0cf' },
+        // ink: the slanted black panel behind "SALT" in the logo (#151515), warmed a touch so it isn't flat black
+        ink: { DEFAULT: '#171512', soft: '#3d3832', mute: '#6a635a' },
+        // surface: the cream ground of the logo and the banner (#fef5ec / #fef5f0)
+        surface: { DEFAULT: '#fef5ec', deep: '#f6e8d6', paper: '#fffaf4' },
+        // action: the orange "ELECTRICAL" bar (#fc9606). Reserved for Call / Quote / links. Always dark text on it.
+        action: { DEFAULT: '#fc9606', hover: '#e98700', deep: '#b86400' },
+        // steel: the grey end caps of the 5A fuse in the logo (#949492) — secondary line-art and rules
+        steel: { DEFAULT: '#949492', light: '#c9c7c2', dark: '#5e5d5a' },
+        // fuse: the cream body of the BS 1362 fuse in the logo — illustration fill only
+        fuse: '#fbecd2',
       },
       fontFamily: {
-        display: ['"Red Hat Display Variable"', '"Arial Black"', 'system-ui', 'sans-serif'],
-        sans: ['"Host Grotesk Variable"', 'system-ui', '-apple-system', '"Segoe UI"', 'sans-serif'],
-        mono: ['"Chivo Mono"', 'ui-monospace', 'Menlo', 'monospace'],
+        // Heavy italic grotesk, close in spirit to the logo's slanted white lettering
+        display: ['"Chivo Variable"', 'system-ui', 'sans-serif'],
+        sans: ['"Chivo Variable"', 'system-ui', '-apple-system', '"Segoe UI"', 'sans-serif'],
+        // The printing on the fuse ("BS 1362") and on wiring drawings
+        mono: ['"Chivo Mono Variable"', 'ui-monospace', 'Menlo', 'monospace'],
       },
-      maxWidth: { site: '82rem' },
+      maxWidth: { site: '80rem' },
       transitionTimingFunction: { out: 'cubic-bezier(.2,.7,.2,1)', snap: 'cubic-bezier(.3,1.4,.5,1)' },
-      keyframes: {
-        'fade-up': { '0%': { opacity: 0, transform: 'translateY(14px)' }, '100%': { opacity: 1, transform: 'none' } },
-      },
-      animation: { 'fade-up': 'fade-up .6s cubic-bezier(.2,.7,.2,1) both' },
     },
   },
   plugins: [],
