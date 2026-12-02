@@ -140,33 +140,36 @@
 <main id="main">
 
 <!-- =====================================================================
-     HERO: the logo's panel and bar, scaled up to the whole screen
+     HERO: plain headline on the left, photo in the logo's slanted frame
+     (PLACEHOLDER STOCK PHOTO: swap for the client's own when they send one)
      ===================================================================== -->
 <section class="relative flex min-h-[100svh] flex-col overflow-hidden pt-[64px] md:pt-[72px]" aria-labelledby="hero-title">
-  <div class="mx-auto flex w-full max-w-site flex-1 flex-col justify-center px-4 pb-6 pt-12 md:px-8 md:pb-10 md:pt-10">
+  <div class="mx-auto grid w-full max-w-site flex-1 items-center gap-8 px-4 pb-8 pt-5 md:px-8 md:pb-10 lg:grid-cols-[minmax(0,1.05fr)_minmax(0,1fr)] lg:gap-14 lg:pt-6">
 
-    <div class="relative">
-    <h1 id="hero-title" class="relative text-[clamp(3.3rem,16.4vw,10.5rem)] leading-[.9] md:text-[min(11.6vw,10.5rem)]">
-      <span class="hero-panel panel -mx-2 block px-6 pb-8 pt-9 text-surface sm:mx-0 md:px-14 md:pb-11 md:pt-10">
-        <span class="d-black block text-[1em]">Homes<span class="hero-fuse fuse-slash !ml-[.12em] !h-[1.02em] !w-[.78em] !align-[-.14em]" aria-hidden="true"><svg><use href="#fuse"/></svg></span><span class="sr-only"> and </span></span>
-        <span class="d-black block text-right text-[1em] md:pr-[4%]">businesses<span class="sr-only">,</span></span>
-      </span>
-      <span class="hero-bar bar mt-3 ml-2 block w-[94%] px-3 py-3 sm:px-6 text-center md:ml-[1.5%] md:mt-4 md:w-[78%] md:py-4">
-        <span class="block whitespace-nowrap text-[.78rem] font-extrabold italic uppercase tracking-[.16em] text-ink sm:text-xl sm:tracking-[.3em] lg:text-[1.6rem] lg:tracking-[.42em]">Electricians across Guernsey</span>
-      </span>
-    </h1>
-    <!-- sticker, from the December post -->
-    <a href="#december" class="sticker hero-in absolute -top-7 right-1 z-10 block rounded-lg border-2 border-ink bg-fuse px-4 py-2.5 text-[.95rem] font-extrabold leading-tight shadow-[4px_4px_0_#171512] transition-transform duration-200 hover:rotate-2 md:-right-3 md:-top-9" style="--d:1.2s">Booking now<br>for December</a>
-    </div>
-
-
-    <div class="mt-8 grid gap-6 md:mt-10 lg:grid-cols-[1fr_auto] lg:items-end lg:gap-10">
-      <p class="hero-in max-w-[34rem] text-lg leading-relaxed md:text-xl" style="--d:.9s">New lights, extra sockets and the other electrical jobs on your list. Domestic and commercial work anywhere on the island, with a quote before we start.</p>
-      <div class="hero-in flex flex-col gap-3 sm:flex-row sm:items-center sm:gap-5" style="--d:1.05s">
+    <div>
+      <h1 id="hero-title" class="hero-in d-black text-[clamp(2.6rem,10.5vw,5.4rem)] leading-[.95]" style="--d:.15s">Domestic and commercial electricians in Guernsey</h1>
+      <p class="hero-in mt-6 max-w-[33rem] text-lg leading-relaxed md:text-xl" style="--d:.3s">New lights, extra sockets and the other electrical jobs on your list, for homes and businesses across the island. Get in touch for a quote.</p>
+      <div class="hero-in mt-8 flex flex-col gap-3 sm:flex-row sm:items-center sm:gap-5" style="--d:.42s">
         <a href="tel:+447781111355" class="btn btn-action !min-h-[56px] !px-7 !text-lg"><svg><use href="#i-phone"/></svg>Call 07781 111355</a>
         <a href="#contact" class="btn btn-line !min-h-[56px] !px-7 !text-lg"><svg><use href="#i-quote"/></svg>Get a quote</a>
       </div>
+      <p class="hero-in mt-7 hidden flex-wrap gap-x-6 sm:flex gap-y-2 text-[.98rem] font-semibold text-ink-soft" style="--d:.55s">
+        <span class="inline-flex items-center gap-2"><span class="h-[3px] w-4 -skew-x-12 rounded bg-action"></span>Homes and businesses</span>
+        <span class="inline-flex items-center gap-2"><span class="h-[3px] w-4 -skew-x-12 rounded bg-action"></span>Anywhere in Guernsey</span>
+      </p>
     </div>
+
+    <figure class="hero-in relative order-first mx-3 mb-4 sm:mx-6 lg:order-none lg:mx-0 lg:mb-0 lg:mr-4" style="--d:.2s">
+      <div class="hero-photo relative overflow-hidden rounded-[20px] bg-ink">
+        <img src="images/work/electrician-meter.webp" srcset="images/work/electrician-meter-sm.webp 800w, images/work/electrician-meter.webp 1600w" sizes="(min-width:1024px) 46vw, 92vw" width="1600" height="1068" alt="Electrician working on a meter box" fetchpriority="high" class="h-full w-full object-cover object-[35%_50%]">
+      </div>
+      <figcaption class="hero-bar bar absolute -bottom-5 left-[6%] right-[12%] sm:right-[40%] lg:right-[34%] px-5 py-3 md:-bottom-6 md:py-4">
+        <span class="flex items-center gap-3 text-ink">
+          <span class="fuse-slash !m-0 !h-8 !w-7 shrink-0" aria-hidden="true"><svg><use href="#fuse-plain"/></svg></span>
+          <span class="text-[1rem] font-extrabold italic leading-tight md:text-lg">Now booking for December</span>
+        </span>
+      </figcaption>
+    </figure>
   </div>
 
   <!-- Divider drawn from the trade: a wiring run with switch, light and socket on it -->
@@ -262,6 +265,7 @@
     <div class="lg:col-start-1 lg:row-start-2">
       <div class="svc-panel border-t-2 border-surface/15 pt-8" data-svc-panel>
         <div id="svc-lights" role="tabpanel" aria-labelledby="tab-lights" data-svc="lights">
+          <img data-in src="images/work/new-lights-sm.webp" srcset="images/work/new-lights-sm.webp 800w, images/work/new-lights.webp 1600w" sizes="(min-width:1024px) 34rem, 92vw" width="800" height="500" alt="Electrician on a stepladder fitting new ceiling lights" loading="lazy" class="mb-7 aspect-[16/9] w-full max-w-[34rem] rounded-xl object-cover object-[50%_30%]">
           <h3 data-in class="text-[2.1rem] font-black italic leading-none tracking-tight text-surface md:text-[2.6rem]">New lights</h3>
           <p data-in class="mt-4 max-w-[32rem] text-surface/85">A light where you need one, or an old fitting swapped for a new one. Fitted and connected, ready to use.</p>
           <ul data-in class="tick-list mt-5 space-y-2 text-surface/90">
@@ -272,6 +276,7 @@
           <a data-in href="#contact" class="btn btn-action mt-7" data-pick="New lights">Get a quote for lights</a>
         </div>
         <div id="svc-sockets" role="tabpanel" aria-labelledby="tab-sockets" data-svc="sockets" hidden>
+          <img data-in src="images/work/sockets-sm.webp" srcset="images/work/sockets-sm.webp 800w, images/work/sockets.webp 1600w" sizes="(min-width:1024px) 34rem, 92vw" width="800" height="500" alt="Wiring a new socket" loading="lazy" class="mb-7 aspect-[16/9] w-full max-w-[34rem] rounded-xl object-cover object-center">
           <h3 data-in class="text-[2.1rem] font-black italic leading-none tracking-tight text-surface md:text-[2.6rem]">Extra sockets</h3>
           <p data-in class="mt-4 max-w-[32rem] text-surface/85">More sockets where you actually use them, so the extension leads can go back in the drawer.</p>
           <ul data-in class="tick-list mt-5 space-y-2 text-surface/90">
@@ -282,6 +287,7 @@
           <a data-in href="#contact" class="btn btn-action mt-7" data-pick="Extra sockets">Get a quote for sockets</a>
         </div>
         <div id="svc-house" role="tabpanel" aria-labelledby="tab-house" data-svc="house" hidden>
+          <img data-in src="images/work/consumer-unit-sm.webp" srcset="images/work/consumer-unit-sm.webp 800w, images/work/consumer-unit.webp 1600w" sizes="(min-width:1024px) 34rem, 92vw" width="800" height="500" alt="Circuit breakers in a consumer unit" loading="lazy" class="mb-7 aspect-[16/9] w-full max-w-[34rem] rounded-xl object-cover object-[50%_40%]">
           <h3 data-in class="text-[2.1rem] font-black italic leading-none tracking-tight text-surface md:text-[2.6rem]">Around the house</h3>
           <p data-in class="mt-4 max-w-[32rem] text-surface/85">The other electrical jobs on the list. Tell us what needs doing and we'll give you a price for it.</p>
           <ul data-in class="tick-list mt-5 space-y-2 text-surface/90">
@@ -292,6 +298,7 @@
           <a data-in href="#contact" class="btn btn-action mt-7" data-pick="Another job around the house">Get a quote for your job</a>
         </div>
         <div id="svc-commercial" role="tabpanel" aria-labelledby="tab-commercial" data-svc="commercial" hidden>
+          <img data-in src="images/work/commercial-sm.webp" srcset="images/work/commercial-sm.webp 800w, images/work/commercial.webp 1600w" sizes="(min-width:1024px) 34rem, 92vw" width="800" height="500" alt="Electrician standing by a meter box" loading="lazy" class="mb-7 aspect-[16/9] w-full max-w-[34rem] rounded-xl object-cover object-[50%_30%]">
           <h3 data-in class="text-[2.1rem] font-black italic leading-none tracking-tight text-surface md:text-[2.6rem]">Commercial</h3>
           <p data-in class="mt-4 max-w-[32rem] text-surface/85">Electrical work for businesses across Guernsey, as well as homes. Tell us about the premises and the job.</p>
           <ul data-in class="tick-list mt-5 space-y-2 text-surface/90">

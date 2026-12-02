@@ -34,14 +34,20 @@ The logo was redrawn as a clean SVG (same lettering, layout and colours as the F
 
 ## The idea
 
-The hero is the logo's own construction at full size: the black slanted panel, the orange bar and the 5A fuse used as the slash in "Homes / businesses". The fuse then becomes a circuit: services are a wiring drawing where you close a switch to see each job, and the quote form closes the last switch and lights the lamp.
+The hero is a plain headline next to a photo cut to the logo's slanted panel shape, with the orange bar from the logo across its foot. The 5A fuse from the logo leads into a circuit: services are a wiring drawing where you close a switch to see each job, and the quote form closes the last switch and lights the lamp.
 
 ## Editing
 
 - **Text:** edit `index.html`.
 - **Colours / fonts:** `tailwind.config.js`, then `npm install && npm run build`.
 - **Services explorer:** each service has a branch in the circuit SVG (`<g class="branch" data-tab="…">` in the services section) and a matching panel (`<div data-svc="…">`). To add one, copy a branch (move its `y` values down 100 and grow the SVG `viewBox` height) and copy a panel with the same key. Add the service to the form's `<select>` too.
-- **Adding work photos:** the pack had no job photos, so there's no gallery yet. When the client sends some, export each as `images/work/name.webp` (~1600px) and `name-sm.webp` (~800px) and we'll add a gallery section between "How a job runs" and "Get a quote".
+- **Placeholder photos (swap before going live):** the pack had no job photos, so `images/work/` holds stock placeholders:
+  - `electrician-meter`, `commercial`: Unsplash (photos by ThisisEngineering), Unsplash licence
+  - `consumer-unit`: Unsplash, Unsplash licence
+  - `new-lights`: Wikimedia Commons, "Shane Henning, electrician, installing new LED bulbs" (NPS / Jacob W. Frank), public domain
+  - `sockets`: Wikimedia Commons, "Electrician installing socket 20160817" by Santeri Viinamäki, CC BY-SA 4.0 (needs a credit if it stays; better replaced)
+  Replace each with the client's own photo at the same file names (1600px `name.webp` + 800px `name-sm.webp`).
+- **Adding work photos:** there's no gallery yet. When the client sends some, export each as `images/work/name.webp` (~1600px) and `name-sm.webp` (~800px) and we'll add a gallery section between "How a job runs" and "Get a quote".
 - **December band:** time-limited. Swap the copy in the `#december` section (or delete the section and the sticker in the hero) after Christmas.
 
 ## Going live — checklist

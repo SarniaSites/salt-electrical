@@ -218,3 +218,7 @@
 .step-wire-v { transform: scaleY(0); transform-origin: top; }
 .is-in .step-wire, .is-in .step-wire-v { transform: none; transition: transform 1.4s cubic-bezier(.4,0,.2,1); }
 @media (prefers-reduced-motion: reduce) { .step-wire, .step-wire-v { transform: none !important; } }
+/* Hero photo cut to the logo's slanted panel */
+.hero-photo { aspect-ratio: 16 / 9; transform: skewX(var(--slant)); }
+.hero-photo img { transform: skewX(calc(var(--slant) * -1)) scale(1.22); transform-origin: center; }
+@media (min-width: 640px) { .hero-photo { aspect-ratio: 16 / 10; } } @media (min-width: 1024px) { .hero-photo { aspect-ratio: 4 / 4.4; } }
